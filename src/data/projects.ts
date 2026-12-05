@@ -35,7 +35,7 @@ export const DataProjects: DataProjectProps[] = [
     image: "/a-forja-barber.png",
     category: "Fullstack",
     githubUrl: "https://github.com/jonatasem/a_forja",
-    deployUrl: "https://a-forja-jet.vercel.app",
+    deployUrl: "",
     details: {
       overview:
         "Solução SaaS desenvolvida para eliminar conflitos de agenda e reduzir faltas em barbearias por meio de cálculos dinâmicos de disponibilidade e mensageria assíncrona automatizada via WhatsApp.",
