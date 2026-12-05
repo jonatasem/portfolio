@@ -16,30 +16,44 @@ export interface DataProjectProps {
 export const DataProjects: DataProjectProps[] = [
   {
     id: "0",
-    title: "A Forja – BarberSpace Platform",
-    description: "Plataforma corporativa para o gerenciamento inteligente de barbearias e agendamentos. Gestão de horários, serviços dinâmicos e controle de permissões.",
-    techs: ["Next.JS", "TypeScript", "TailwindCSS", "Node.JS", "MongoDB", "Docker", "API Evolution", "Oracle Cloud", "Messageria"],
+    title: "A Forja – SaaS de Agendamento & Automação",
+    description:
+      "Plataforma SaaS para automação de agendas de barbearias, bloqueio dinâmico de conflitos por duração de serviço e notificações transacionais via WhatsApp.",
+    techs: [
+      "Next.js",
+      "TypeScript",
+      "Node.js",
+      "Fastify",
+      "MongoDB",
+      "PostgreSQL",
+      "Redis",
+      "Docker",
+      "Evolution API",
+      "Oracle Cloud",
+      "Jest",
+    ],
     image: "/a-forja-barber.png",
     category: "Fullstack",
     githubUrl: "https://github.com/jonatasem/a_forja",
     deployUrl: "https://a-forja-jet.vercel.app",
     details: {
-      overview: "A Forja é uma plataforma web para agendamentos online e gestão comercial de barbearias, otimizando o fluxo de atendimento entre clientes e profissionais.",
+      overview:
+        "Solução SaaS desenvolvida para eliminar conflitos de agenda e reduzir faltas em barbearias por meio de cálculos dinâmicos de disponibilidade e mensageria assíncrona automatizada via WhatsApp.",
       architecture: [
-        "Construído em Next.js App Router utilizando Server Components e rotas otimizadas.",
-        "Gerenciamento avançado de formulários combinando React Hook Form e validações Zod.",
-        "Interface moderna, fluida e responsiva com abordagem Mobile-First via Tailwind CSS."
-      ]
-    }
+        "Algoritmo de disponibilidade dinâmica que calcula a duração real de cada serviço para filtrar horários e impedir sobreposição de agendamentos.",
+        "API RESTful em Node.js, Fastify e TypeScript (arquitetura Controller-Service) com autenticação stateless via JWT, validação estrita com Zod e testes unitários em Jest.",
+        "Orquestração de containers Docker (Evolution API, PostgreSQL e Redis) em VPS Linux na Oracle Cloud para processamento assíncrono de mensagens e alta disponibilidade.",
+        "Frontend responsivo (Mobile-First) em Next.js App Router e Tailwind CSS com validação integrada via React Hook Form e Zod.",
+      ],
+    },
   },
   {
     id: "1",
-    title: "AgroFlow – Fleet & Work Order CMMS",
+    title: "AgroFlow – Gestão Operacional & CMMS Agrícola",
     description:
-      "Sistema web full-stack para gestão de ordens de serviço, atendimento por setor e manutenção de frotas e equipamentos agrícolas com controle de acesso por perfil.",
+      "Sistema CMMS full-stack para controle de ordens de serviço de frotas agrícolas, apuração de MTTR e SLAs entre setores com RBAC e alta performance.",
     techs: [
       "Next.js",
-      "React",
       "TypeScript",
       "Tailwind CSS",
       "Node.js",
@@ -48,6 +62,9 @@ export const DataProjects: DataProjectProps[] = [
       "MongoDB",
       "JWT",
       "RBAC",
+      "Zod",
+      "Jest",
+      "Railway",
     ],
     image: "/agro-flow.png",
     category: "Fullstack",
@@ -55,12 +72,13 @@ export const DataProjects: DataProjectProps[] = [
     deployUrl: "https://agro-flow-ivory.vercel.app",
     details: {
       overview:
-        "AgroFlow é uma aplicação full-stack desenvolvida para centralizar a abertura de ordens de serviço por equipamento/frota, o acompanhamento de atendimentos por setor e o cálculo do tempo de manutenção operacional.",
+        "Plataforma desenvolvida para substituir controles manuais de manutenção de frotas agrícolas, centralizando ordens de serviço (O.S.) por equipamento e calculando indicadores operacionais de MTTR e SLAs em tempo real.",
       architecture: [
-        "Frontend em Next.js (App Router) com TypeScript e Tailwind CSS em abordagem Mobile-First, utilizando cards responsivos no celular e tabela no desktop.",
-        "Backend em Node.js e Fastify com arquitetura modular de controllers e services, autenticação JWT, validação e controle de acesso baseado em perfis (RBAC).",
-        "Persistência com Prisma ORM e MongoDB, agrupando chamados na mesma O.S. aberta e gerenciando estados de setor (iniciar, pausar, retomar e finalizar).",
+        "Backend em Node.js e Fastify estruturado com plugins, hooks preHandler e arquitetura Controller-Service, garantindo controle de acesso granular por perfil (RBAC) e JWT.",
+        "Agregações e persistência com Prisma ORM e MongoDB, agrupando múltiplos chamados na mesma O.S. ativa e controlando estados de atendimento por setor (iniciar, pausar, retomar e finalizar).",
+        "Frontend migrado para Next.js (App Router com SSR e Server Actions) para eliminar gargalos de latência na autenticação e problemas de hidratação, com layout adaptativo (cards no mobile, tabelas no desktop).",
+        "Validação defensiva de entradas em runtime com Zod e suíte completa de testes unitários automatizados com Jest.",
       ],
     },
-  }
+  },
 ];
