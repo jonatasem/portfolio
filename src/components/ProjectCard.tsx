@@ -3,7 +3,6 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import {
-  LuExternalLink,
   LuGithub,
   LuFileText,
   LuX,
@@ -55,16 +54,6 @@ export const ProjectCard = ({ project }: ProjectCardProps) => {
                   <LuGithub size={14} />
                 </a>
               )}
-
-              <a
-                href={project.deployUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={(e) => e.stopPropagation()}
-                className="px-3 py-1 rounded-full bg-emerald-500 text-slate-950 text-[11px] font-extrabold flex items-center gap-1.5 shadow-lg shadow-emerald-500/20 hover:bg-emerald-400 transition-colors"
-              >
-                <LuExternalLink size={12} /> Ver ao vivo
-              </a>
             </div>
           </div>
 
@@ -194,14 +183,6 @@ export const ProjectCard = ({ project }: ProjectCardProps) => {
 
               {/* Ações no Rodapé */}
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-4 border-t border-slate-800">
-                <a
-                  href={project.deployUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex-1 justify-center px-5 py-3 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold rounded-2xl transition-all flex items-center gap-2 text-sm"
-                >
-                  <LuExternalLink size={16} /> Acessar Aplicação
-                </a>
                 {project.githubUrl && (
                   <a
                     href={project.githubUrl}

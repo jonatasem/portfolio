@@ -6,7 +6,6 @@ export interface DataProjectProps {
   image: string;
   category: 'Frontend' | 'Backend' | 'Fullstack' | 'Geotech';
   githubUrl: string;
-  deployUrl: string;
   details: {
     overview: string;
     architecture: string[];
@@ -35,7 +34,6 @@ export const DataProjects: DataProjectProps[] = [
     image: "/a-forja-barber.png",
     category: "Fullstack",
     githubUrl: "https://github.com/jonatasem/a_forja",
-    deployUrl: "",
     details: {
       overview:
         "Solução SaaS desenvolvida para eliminar conflitos de agenda e reduzir faltas em barbearias por meio de cálculos dinâmicos de disponibilidade e mensageria assíncrona automatizada via WhatsApp.",
@@ -69,7 +67,6 @@ export const DataProjects: DataProjectProps[] = [
     image: "/agro-flow.png",
     category: "Fullstack",
     githubUrl: "https://github.com/jonatasem/agro-flow",
-    deployUrl: "https://agro-flow-ivory.vercel.app",
     details: {
       overview:
         "Plataforma desenvolvida para substituir controles manuais de manutenção de frotas agrícolas, centralizando ordens de serviço (O.S.) por equipamento e calculando indicadores operacionais de MTTR e SLAs em tempo real.",
